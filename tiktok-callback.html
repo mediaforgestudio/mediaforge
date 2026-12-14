@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>MediaForge Uploader – TikTok sign-in</title>
+<style>body{font-family:Helvetica,Arial,sans-serif;max-width:640px;margin:60px auto;padding:0 18px;text-align:center}</style></head><body>
+<h1>TikTok sign-in</h1><p id="m">Returning to MediaForge Uploader on this computer …</p>
+<script>
+// Leitet den Anmelde-Code an das lokale Programm (nur dieser Rechner) weiter. Es wird nichts gespeichert.
+var q = location.search;
+if (q.indexOf("code=") > -1 || q.indexOf("error=") > -1) {
+  location.replace("http://127.0.0.1:8766/callback" + q);
+} else { document.getElementById("m").textContent = "No sign-in data found."; }
+</script></body></html>
